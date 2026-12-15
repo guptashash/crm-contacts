@@ -185,7 +185,7 @@ What I'd change for production scale (not implemented):
 
 ## AI usage
 
-> Edit this section so it's in your own words and accurate to how you worked.
+>AI usage section.
 
 - **Tool:** Claude (claude.ai).
 - **Used for:** analysing the assignment and guidance PDFs into a plan, scaffolding commands, drafting backend and frontend code and tests, and reviewing the result. I ran, tested and reviewed each part myself.
